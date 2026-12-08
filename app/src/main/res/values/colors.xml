@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        组件：很淡的半透明深色底 + 白字。前两位是不透明度（00 全透明，FF 不透明），
+        想更淡或更深只改这两位。底色淡了以后，浅色壁纸上的白字靠文字阴影保证看得清。
+    -->
+    <color name="widget_background">#1F000000</color>
+    <color name="widget_text">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#F2FFFFFF</color>
+    <color name="widget_text_shadow">#73000000</color>
+
+    <color name="icon_background">#FF2F80ED</color>
+
+    <color name="text_primary">#FF1A1A1A</color>
+    <color name="text_secondary">#FF666666</color>
+</resources>

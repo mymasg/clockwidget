@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">时间小组件</string>
+
+    <string name="widget_label">时间</string>
+    <string name="widget_description">在桌面显示当前时间、日期、星期和农历</string>
+
+    <!-- TextClock 的格式串，不是给人读的文案。 -->
+    <string name="widget_time_format_24" translatable="false">HH:mm</string>
+    <string name="widget_time_format_12" translatable="false">h:mm</string>
+    <string name="widget_date_format_24">M月d日 EEEE</string>
+    <string name="widget_date_format_12">M月d日 EEEE a</string>
+    <string name="widget_lunar_format">农历%1$s</string>
+
+    <string name="label_preview">组件预览</string>
+    <string name="action_add_widget">添加到桌面</string>
+    <string name="hint_pin_supported">点击下方按钮，可直接把组件添加到桌面；也可以长按桌面空白处，在组件列表里找到“时间小组件”。</string>
+    <string name="hint_manual_add">当前桌面不支持应用内直接添加。请长按桌面空白处，在组件列表里找到“时间小组件”后手动添加。</string>
+</resources>
